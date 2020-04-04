@@ -6,7 +6,7 @@ The intelligence of the AI, in this case, how good of a move it makes every turn
 *  Sample size, the amount of random games the AI will play.
 *  Search Depth, the amount of moves the AI will look ahead in the random games
 
-**Evaluation Proposal:** Implement AI Agents MiniMax, Monte Carlo and a combination of the two (which will be referred to as Mini Carlo) and let them 'fight' each other on a simple board game and compare the total games won using different parameters for recursion depth (Minimax and Mini Carlo) and game samples (Monte Carlo and Mini Carlo).
+**Evaluation Proposal:** Implement MonteCarlo algorithm on a checkers game and let it fight random agents and itself with different parameters for samples (game simulations played) and depth (moves made in the game simulations) compare the total games won out of an amount of games.
 
 **Relevance:** In most games the Monte Carlo algorithm can be applied as a descent to good opponent. Monte Carlo can also be used to find the probability of different outcomes or values in a process that is (heavily) dependent on random variables. Even though Monte Carlo can be applied in most games as an opponent, it does take some time to compute and therefore it becomes less viable in real-time games. Moreover, in most games certain enemies have a certain behavior, therefore Monte Carlo is probably most useful in turn-based games.
 
