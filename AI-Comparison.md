@@ -13,21 +13,23 @@ The intelligence of the AI, in this case, how good of a move it makes every turn
 ## Monte Carlo Algorithm
 The idea behind Monte Carlo is to sample an amount of simulations of a scenario and from these simulations you can get the most likely outcome. In (turn-based) games, the Monte Carlo algorithm is applied as follows. First you get all the possible moves or scenarios that can be made within 1 turn. For checkers this would be moving a piece or jumping over a piece. One by one each of these moves will be made and an amount of games will be played from that state forth. For each of those games there will be a winner (or draw), using this win value or score (if applied on a game were scores are more important than winning, soccer, though not turn-based, perhaps). With all these scores an average score can be calculated, and that for each possible move. using all these average scores we can than decide which average score is the best and therefore we may assume that the move which gave us that score is the best move possible.
 
-# Comparing `Monte Carlo agent` vs. `Random agent`
+## Comparing `Monte Carlo agent` vs. `Random agent`
 The first comparison is between the Monte Agent, which uses the Monte Carlo algorithm, and the Random Agent, which makes random moves, on the checkers game. A small note, the random agent will prefer jumps (the move to take the opponent's tile) over a regular move. I compared the agents by slowly increasing the Monte Carlo samples, starting with 1, up to 100. On every comparison, I made the agents play 200 games against each other. 100 games where the Monte Carlo agent was white, and therefore had the opening move and 100 games where the random agent was white. 
-![Monte Carlo Agent vs. Random Agent Results](https://github.com/Jelled1st/AdvancedTools/blob/master/wiki_images/monte_carlo_vs_random_chart.png)
-From the graph it becomes clear that going over 100 will not increase the results, for the highest result was at 75/80 samples for the Monte Carlo agent.
+![Monte Carlo Agent vs. Random Agent Results](https://github.com/Jelled1st/AdvancedTools/blob/master/wiki_images/monte_carlo_vs_greedy_graph.png)
 
-## Analysis
+### Analysis
 In the graph can be seen that Monte Carlo with 1 sample will still win more than half the games from the random agent. This is because, even though that 1 sample still has a complete random outcome, Monte Carlo will still use the information whether it lost/won that 1 sample. The graph also shows that the difference between 1, 2, 3 and 4 samples is small. The amount of wins even go down on 2 and 4 samples compared to 1 and 3 samples, this indicates that so few samples is basically a random outcome, but still keep in mind that Monte Carlo still uses the small amount of information it has and therefore still has a better chance of winning than the random agent. In the graph can also be seen that from 40 samples forth it is almost a straight line, indicating that having more than 40 samples will not increase the amount of wins by a lot. Furthermore at 75 and 80 samples the win rate is maximized and from there it goes down. From this information we can assume that simply increasing the samples will not always guarantee a better win rate. From the graph can be said that the Monte Carlo agent at 80 samples will make for a good opponent.
 
-# Comparing `Monte Carlo agent with variable samples` vs. `Monte Carlo agent with 80 samples`
-The setup will be quite similar to the Monte Carlo vs Random setup. There will be two Monte Carlo agents. One will play with 80 samples and the other one will be adjusted to compare. The reason to use 80 samples is because in the Monte Carlo vs random, 80 samples seemed to wield the best results. Similarly to the Monte Carlo vs random comparison, 200 games will be played for each comparison, 100 games where Monte Carlo with variable samples will play as white and 100 games where Monte Carlo with 80 samples will play white. *Results are not in yet*.
+## Comparing `Monte Carlo agent with variable samples` vs. `Monte Carlo agent with 80 samples`
+The setup will be quite similar to the Monte Carlo vs Random setup. There will be two Monte Carlo agents. One will play with 80 samples and the other one will be adjusted to compare. The reason to use 80 samples is because in the Monte Carlo vs random, 80 samples seemed to wield the best results. Similarly to the Monte Carlo vs random comparison, 200 games will be played for each comparison, 100 games where Monte Carlo with variable samples will play as white and 100 games where Monte Carlo with 80 samples will play white. 
+![Monte Carlo Agent Variable samples vs. Monte Carlo 80 samples up to 200 samples](https://github.com/Jelled1st/AdvancedTools/blob/master/wiki_images/monte_carlo_var_vs_monte_carlo_80_200_graph.png) 
+![Monte Carlo Agent Variable samples vs. Monte Carlo 80 samples up to 2000 samples](https://github.com/Jelled1st/AdvancedTools/blob/master/wiki_images/monte_carlo_var_vs_monte_carlo_80_2000_graph.png)
+The first graph shows all the results up to 200 samples. The second graph goes up to 2000 samples.
 
-## Analysis
-*Waiting for results*  
+### Analysis
+The graph is kind of what you would expect. The Monte Carlo agent with variable samples start winning from Monte Carlo with 80 samples at around 80 samples. In the second graph, which shows results of up to Monte Carlo with 2000 samples vs. Monte Carlo with 80 samples, you can see that even if a Monte Carlo agent with 500 or more samples would not win all 100 games from Monte Carlo with 80 samples. Because of this and because of the fact that the wins can never be more than 100 (because that is the amount of games played) the graph takes a shape of a logarithmic function. However, the first graph shows a more linear function, which is because up to 200 samples wins can just go up, since it is no where near 100 wins yet.
 
-# Sources
+## Sources
 * Kenton, W. (2019, June 10). Monte Carlo Simulation Definition. Retrieved from Investopedia: https://www.investopedia.com/terms/m/montecarlosimulation.asp
 
 
