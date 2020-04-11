@@ -27,7 +27,7 @@ The setup will be quite similar to the Monte Carlo vs Random setup. There will b
 The first graph shows all the results up to 200 samples. The second graph goes up to 2000 samples.
 
 ### Analysis
-The graph is kind of what you would expect. The Monte Carlo agent with variable samples start winning from Monte Carlo with 80 samples at around 80 samples. In the second graph, which shows results of up to Monte Carlo with 2000 samples vs. Monte Carlo with 80 samples, you can see that even if a Monte Carlo agent with 500 or more samples would not win all 100 games from Monte Carlo with 80 samples. Because of this and because of the fact that the wins can never be more than 100 (because that is the amount of games played) the graph takes a shape of a logarithmic function. However, the first graph shows a more linear function, which is because up to 200 samples wins can just go up, since it is no where near 100 wins yet.
+The graph is kind of what you would expect. The Monte Carlo agent with variable samples start winning from Monte Carlo with 80 samples at around 80 samples. In the second graph, which shows results of up to Monte Carlo with 2000 samples vs. Monte Carlo with 80 samples, you can see that even if a Monte Carlo agent with 500 or more samples would not win all 100 games from Monte Carlo with 80 samples. Because of this and because of the fact that the wins can never be more than 100 (because that is the amount of games played) the graph takes a shape of a logarithmic function.
 
 ## Sources
 * Kenton, W. (2019, June 10). Monte Carlo Simulation Definition. Retrieved from Investopedia: https://www.investopedia.com/terms/m/montecarlosimulation.asp
