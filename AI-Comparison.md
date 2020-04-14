@@ -48,7 +48,7 @@ When getting the first results for this variable depth research I started compar
 ![Graph of Monte Carlo variable depth and 500 samples vs. Monte Carlo 80 samples](https://github.com/Jelled1st/AdvancedTools/blob/master/wiki_images/monte_carlo_variable_play_depth_graph_500_samples.png)
 Once again, the -1 at the end of the graph indicates a full play depth.
 
-Though not as clear as in the Monte Carlo variable depth 80 samples vs. Monte Carlo 80 samples, you can still see that in the play depth 2-10 there is a high win-rate.
+Though not as clear as in the Monte Carlo variable depth 80 samples vs. Monte Carlo 80 samples, you can still see the same results. a depth of 1 results in a 'bad' win-rate, and a play depth of 2-10 there is a really high win-rate.
 
 ## Sources
 * Kenton, W. (2019, June 10). Monte Carlo Simulation Definition. Retrieved from Investopedia: https://www.investopedia.com/terms/m/montecarlosimulation.asp
